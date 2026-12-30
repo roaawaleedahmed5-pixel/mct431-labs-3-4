@@ -1,0 +1,13 @@
+2026-12-30T19:55:43.838+02:00 ESP32 > >>> 
+2026-12-30T19:55:43.839+02:00 ESP32 > >>> 
+2026-12-30T19:55:43.844+02:00 ESP32 > MicroPython v1.29.0 on 2026-08-24; Generic ESP32 module with ESP32
+2026-12-30T19:55:43.848+02:00 ESP32 > Type "help()" for more information.
+2026-12-30T19:55:44.236+02:00 host  > import lab_board; lab_board.run('coap',)
+2026-12-30T19:55:44.251+02:00 ESP32 > >>> import lab_board; lab_board.run('coap',)
+2026-12-30T19:55:44.257+02:00 ESP32 > COAP ready UDP 5683
+2026-12-30T19:56:31.172+02:00 ESP32 > Traceback (most recent call last):
+2026-12-30T19:56:31.175+02:00 ESP32 >   File "<stdin>", line 1, in <module>
+2026-12-30T19:56:31.184+02:00 ESP32 >   File "lab_board.py", line 21, in run
+2026-12-30T19:56:31.184+02:00 ESP32 >   File "coap_board.py", line 179, in run
+2026-12-30T19:56:31.186+02:00 ESP32 >   File "coap_board.py", line 64, in retransmit
+2026-12-30T19:56:31.188+02:00 ESP32 > KeyboardInterrupt: 

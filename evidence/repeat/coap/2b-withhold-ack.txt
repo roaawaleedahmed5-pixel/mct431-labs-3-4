@@ -1,0 +1,18 @@
+2026-12-30T19:58:54.874+02:00 Observe register MID=20000 token=8000 threshold_on=25 threshold_off=24
+2026-12-30T19:58:54.930+02:00 t_s=0.055 ACK MID=20000 observe=208 seq=208 value=34.0 ack=none
+2026-12-30T19:58:55.699+02:00 t_s=0.824 CON MID=37003 observe=209 seq=209 value=33.125 ack=sent
+2026-12-30T19:58:56.829+02:00 t_s=1.954 CON MID=37004 observe=210 seq=210 value=32.25 ack=sent
+2026-12-30T19:58:57.690+02:00 t_s=2.815 CON MID=37005 observe=211 seq=211 value=31.375 ack=sent
+2026-12-30T19:58:58.675+02:00 t_s=3.800 CON MID=37006 observe=212 seq=212 value=30.5 ack=sent
+2026-12-30T19:58:59.842+02:00 t_s=4.967 CON MID=37007 observe=213 seq=213 value=29.625 ack=sent
+2026-12-30T19:59:00.964+02:00 t_s=6.089 CON MID=37008 observe=214 seq=214 value=28.75 ack=sent
+2026-12-30T19:59:01.677+02:00 t_s=6.802 CON MID=37009 observe=215 seq=215 value=27.875 ack=sent
+2026-12-30T19:59:02.695+02:00 t_s=7.821 CON MID=37010 observe=216 seq=216 value=27.0 ack=sent
+2026-12-30T19:59:03.691+02:00 t_s=8.816 CON MID=37011 observe=217 seq=217 value=26.125 ack=sent
+2026-12-30T19:59:04.944+02:00 t_s=10.069 CON MID=37012 observe=218 seq=218 value=25.25 ack=sent
+2026-12-30T19:59:05.672+02:00 t_s=10.797 CON MID=37013 observe=219 seq=219 value=24.375 ack=withheld
+2026-12-30T19:59:08.038+02:00 t_s=13.163 CON MID=37013 observe=219 seq=219 value=24.375 ack=withheld
+2026-12-30T19:59:12.835+02:00 t_s=17.960 CON MID=37013 observe=219 seq=219 value=24.375 ack=withheld
+2026-12-30T19:59:22.230+02:00 t_s=27.355 CON MID=37013 observe=219 seq=219 value=24.375 ack=withheld
+2026-12-30T19:59:41.106+02:00 t_s=46.232 CON MID=37013 observe=219 seq=219 value=24.375 ack=withheld
+2026-12-30T20:00:43.016+02:00 SUMMARY elapsed_s=108.142 confirmed_notifications_acked=10 acks_withheld=5 led_responses=0 unanswered_puts=0

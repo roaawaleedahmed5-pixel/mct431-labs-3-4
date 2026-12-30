@@ -1,0 +1,39 @@
+2026-12-30T19:52:49.661+02:00 ESP32 > >>> 
+2026-12-30T19:52:49.661+02:00 ESP32 > >>> 
+2026-12-30T19:52:49.666+02:00 ESP32 > MicroPython v1.29.0 on 2026-08-24; Generic ESP32 module with ESP32
+2026-12-30T19:52:49.670+02:00 ESP32 > Type "help()" for more information.
+2026-12-30T19:52:50.056+02:00 host  > import lab_board; lab_board.run('mqtt', '192.168.137.1', 'lab', 1883)
+2026-12-30T19:52:50.074+02:00 ESP32 > >>> import lab_board; lab_board.run('mqtt', '192.168.137.1', 'lab', 1883)
+2026-12-30T19:52:50.234+02:00 ESP32 > MQTT ready port=1883 keepalive=30 qos=1
+2026-12-30T19:53:50.629+02:00 host  > KEEPALIVE 5
+2026-12-30T19:53:50.671+02:00 ESP32 > KEEPALIVE 5
+2026-12-30T19:53:52.142+02:00 ESP32 > MQTT ready port=1883 keepalive=5 qos=1
+2026-12-30T19:53:55.155+02:00 host  > QOS 0
+2026-12-30T19:53:55.188+02:00 ESP32 > QOS 0
+2026-12-30T19:53:55.188+02:00 host  > HANG 10
+2026-12-30T19:53:55.212+02:00 ESP32 > HANG 10 start seq=65 qos=0
+2026-12-30T19:54:05.225+02:00 ESP32 > HANG done seq=75 dropped=10 queued=0
+2026-12-30T19:54:05.643+02:00 ESP32 > MQTT ready port=1883 keepalive=5 qos=0
+2026-12-30T19:54:08.644+02:00 host  > QOS 1
+2026-12-30T19:54:08.666+02:00 ESP32 > QOS 1
+2026-12-30T19:54:08.667+02:00 host  > HANG 10
+2026-12-30T19:54:08.690+02:00 ESP32 > HANG 10 start seq=78 qos=1
+2026-12-30T19:54:18.695+02:00 ESP32 > HANG done seq=88 dropped=0 queued=10
+2026-12-30T19:54:19.161+02:00 ESP32 > MQTT ready port=1883 keepalive=5 qos=1
+2026-12-30T19:54:29.549+02:00 host  > RATE 200
+2026-12-30T19:54:29.581+02:00 ESP32 > RATE 200
+2026-12-30T19:54:30.611+02:00 ESP32 > GPIO2 on level 1
+2026-12-30T19:54:35.524+02:00 ESP32 > GPIO2 off level 0
+2026-12-30T19:54:38.414+02:00 ESP32 > GPIO2 on level 1
+2026-12-30T19:54:45.034+02:00 ESP32 > GPIO2 off level 0
+2026-12-30T19:54:49.556+02:00 ESP32 > GPIO2 on level 1
+2026-12-30T19:54:57.346+02:00 ESP32 > GPIO2 off level 0
+2026-12-30T19:54:59.792+02:00 ESP32 > GPIO2 on level 1
+2026-12-30T19:55:42.552+02:00 ESP32 > Traceback (most recent call last):
+2026-12-30T19:55:42.556+02:00 ESP32 >   File "<stdin>", line 1, in <module>
+2026-12-30T19:55:42.560+02:00 ESP32 >   File "lab_board.py", line 24, in run
+2026-12-30T19:55:42.563+02:00 ESP32 >   File "mqtt_board.py", line 137, in run
+2026-12-30T19:55:42.567+02:00 ESP32 >   File "mqtt_board.py", line 81, in service
+2026-12-30T19:55:42.570+02:00 ESP32 >   File "umqtt/simple.py", line 150, in publish
+2026-12-30T19:55:42.575+02:00 ESP32 >   File "umqtt/simple.py", line 194, in wait_msg
+2026-12-30T19:55:42.577+02:00 ESP32 > KeyboardInterrupt: 

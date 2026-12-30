@@ -1,0 +1,23 @@
+2026-12-30T20:02:34.904+02:00 SUBACK Granted QoS 1, Granted QoS 1
+2026-12-30T20:02:37.138+02:00 mode=single_command source_seq=211 sent=LED ON reply=led on counted=0
+2026-12-30T20:02:37.753+02:00 mode=single_command source_seq=219 sent=LED OFF reply=led off counted=0
+2026-12-30T20:02:38.162+02:00 mode=single_command source_seq=230 sent=LED ON reply=led on counted=1
+2026-12-30T20:02:39.265+02:00 mode=single_command source_seq=250 sent=LED OFF reply=led off counted=1
+2026-12-30T20:02:40.198+02:00 mode=single_command source_seq=261 sent=LED ON reply=led on counted=1
+2026-12-30T20:02:42.045+02:00 mode=single_command source_seq=282 sent=LED OFF reply=led off counted=1
+2026-12-30T20:02:43.060+02:00 mode=single_command source_seq=294 sent=LED ON reply=led on counted=1
+2026-12-30T20:02:43.884+02:00 mode=single_command source_seq=314 sent=LED OFF reply=led off counted=1
+2026-12-30T20:02:44.061+02:00 mode=single_command source_seq=326 sent=LED ON reply=led on counted=1
+2026-12-30T20:02:44.496+02:00 mode=single_command source_seq=346 sent=LED OFF reply=led off counted=0
+SUMMARY mode=single_command replies_in_complete_windows=7
+2026-12-30T20:02:45.930+02:00 mode=hysteresis_command source_seq=211 sent=LED ON reply=led on counted=0
+2026-12-30T20:02:46.346+02:00 mode=hysteresis_command source_seq=219 sent=LED OFF reply=led off counted=0
+2026-12-30T20:02:46.639+02:00 mode=hysteresis_command source_seq=230 sent=LED ON reply=led on counted=1
+2026-12-30T20:02:47.382+02:00 mode=hysteresis_command source_seq=252 sent=LED OFF reply=led off counted=1
+2026-12-30T20:02:47.576+02:00 mode=hysteresis_command source_seq=261 sent=LED ON reply=led on counted=1
+2026-12-30T20:02:49.089+02:00 mode=hysteresis_command source_seq=284 sent=LED OFF reply=led off counted=1
+2026-12-30T20:02:49.292+02:00 mode=hysteresis_command source_seq=294 sent=LED ON reply=led on counted=1
+2026-12-30T20:02:49.925+02:00 mode=hysteresis_command source_seq=315 sent=LED OFF reply=led off counted=1
+2026-12-30T20:02:50.534+02:00 mode=hysteresis_command source_seq=326 sent=LED ON reply=led on counted=1
+2026-12-30T20:02:50.924+02:00 mode=hysteresis_command source_seq=347 sent=LED OFF reply=led off counted=0
+SUMMARY mode=hysteresis_command replies_in_complete_windows=7

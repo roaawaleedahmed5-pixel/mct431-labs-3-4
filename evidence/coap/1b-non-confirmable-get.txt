@@ -1,0 +1,27 @@
+first_request_hex=52 01 13 88 00 01 b7 72 65 61 64 69 6e 67
+2026-12-30T19:56:08.093+02:00 seq=23 value=27.875 rtt_ms=244.957 request_mid=5000 response_type=NON response_mid=33672 token=0001
+2026-12-30T19:56:09.138+02:00 seq=24 value=27.0 rtt_ms=289.478 request_mid=5001 response_type=NON response_mid=33673 token=0002
+2026-12-30T19:56:10.063+02:00 seq=25 value=26.125 rtt_ms=215.269 request_mid=5002 response_type=NON response_mid=33674 token=0003
+2026-12-30T19:56:10.991+02:00 seq=26 value=25.25 rtt_ms=142.929 request_mid=5003 response_type=NON response_mid=33675 token=0004
+2026-12-30T19:56:11.901+02:00 seq=27 value=24.375 rtt_ms=51.897 request_mid=5004 response_type=NON response_mid=33676 token=0005
+2026-12-30T19:56:13.239+02:00 seq=28 value=23.5 rtt_ms=390.383 request_mid=5005 response_type=NON response_mid=33677 token=0006
+2026-12-30T19:56:14.058+02:00 seq=29 value=22.625 rtt_ms=210.123 request_mid=5006 response_type=NON response_mid=33678 token=0007
+2026-12-30T19:56:14.981+02:00 seq=30 value=21.75 rtt_ms=133.443 request_mid=5007 response_type=NON response_mid=33679 token=0008
+2026-12-30T19:56:15.973+02:00 seq=31 value=20.875 rtt_ms=124.758 request_mid=5008 response_type=NON response_mid=33680 token=0009
+2026-12-30T19:56:17.305+02:00 seq=32 value=20.0 rtt_ms=456.083 request_mid=5009 response_type=NON response_mid=33681 token=000a
+2026-12-30T19:56:18.047+02:00 seq=33 value=20.875 rtt_ms=198.398 request_mid=5010 response_type=NON response_mid=33682 token=000b
+2026-12-30T19:56:18.977+02:00 seq=34 value=21.75 rtt_ms=129.369 request_mid=5011 response_type=NON response_mid=33683 token=000c
+2026-12-30T19:56:19.893+02:00 seq=35 value=22.625 rtt_ms=44.047 request_mid=5012 response_type=NON response_mid=33684 token=000d
+2026-12-30T19:56:21.810+02:00 timeout request_mid=5013
+2026-12-30T19:56:22.809+02:00 timeout request_mid=5014
+2026-12-30T19:56:23.804+02:00 timeout request_mid=5015
+2026-12-30T19:56:24.799+02:00 timeout request_mid=5016
+2026-12-30T19:56:25.431+02:00 seq=40 value=27.0 rtt_ms=582.119 request_mid=5017 response_type=NON response_mid=33689 token=0012
+2026-12-30T19:56:26.348+02:00 seq=42 value=28.75 rtt_ms=500.106 request_mid=5018 response_type=NON response_mid=33690 token=0013
+2026-12-30T19:56:27.238+02:00 seq=42 value=28.75 rtt_ms=389.662 request_mid=5019 response_type=NON response_mid=33691 token=0014
+2026-12-30T19:56:28.078+02:00 seq=43 value=29.625 rtt_ms=229.650 request_mid=5020 response_type=NON response_mid=33692 token=0015
+2026-12-30T19:56:29.487+02:00 seq=45 value=31.375 rtt_ms=638.498 request_mid=5021 response_type=NON response_mid=33693 token=0016
+2026-12-30T19:56:30.131+02:00 seq=45 value=31.375 rtt_ms=283.010 request_mid=5022 response_type=NON response_mid=33694 token=0017
+2026-12-30T19:56:31.147+02:00 seq=46 value=32.25 rtt_ms=298.560 request_mid=5023 response_type=NON response_mid=33695 token=0018
+SUMMARY received=20 sent=24 min_ms=44.047 mean_ms=277.637 max_ms=638.498
+Received 20 of 24 CoAP readings.

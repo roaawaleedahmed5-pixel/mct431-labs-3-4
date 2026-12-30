@@ -1,0 +1,26 @@
+first_request_hex=42 01 13 88 00 01 b7 72 65 61 64 69 6e 67
+2026-12-30T19:57:35.876+02:00 seq=0 value=20.0 rtt_ms=72.574 request_mid=5000 response_type=ACK response_mid=5000 token=0001
+2026-12-30T19:57:36.882+02:00 seq=1 value=20.875 rtt_ms=78.893 request_mid=5001 response_type=ACK response_mid=5001 token=0002
+2026-12-30T19:57:37.881+02:00 seq=2 value=21.75 rtt_ms=78.773 request_mid=5002 response_type=ACK response_mid=5002 token=0003
+2026-12-30T19:57:38.948+02:00 seq=3 value=22.625 rtt_ms=144.954 request_mid=5003 response_type=ACK response_mid=5003 token=0004
+2026-12-30T19:57:39.931+02:00 seq=4 value=23.5 rtt_ms=128.900 request_mid=5004 response_type=ACK response_mid=5004 token=0005
+2026-12-30T19:57:40.956+02:00 seq=5 value=24.375 rtt_ms=153.382 request_mid=5005 response_type=ACK response_mid=5005 token=0006
+2026-12-30T19:57:41.884+02:00 seq=6 value=25.25 rtt_ms=82.716 request_mid=5006 response_type=ACK response_mid=5006 token=0007
+2026-12-30T19:57:42.931+02:00 seq=7 value=26.125 rtt_ms=128.085 request_mid=5007 response_type=ACK response_mid=5007 token=0008
+2026-12-30T19:57:43.962+02:00 seq=8 value=27.0 rtt_ms=160.040 request_mid=5008 response_type=ACK response_mid=5008 token=0009
+2026-12-30T19:57:44.868+02:00 seq=9 value=27.875 rtt_ms=65.446 request_mid=5009 response_type=ACK response_mid=5009 token=000a
+2026-12-30T19:57:45.902+02:00 seq=10 value=28.75 rtt_ms=98.593 request_mid=5010 response_type=ACK response_mid=5010 token=000b
+2026-12-30T19:57:46.835+02:00 seq=11 value=29.625 rtt_ms=32.717 request_mid=5011 response_type=ACK response_mid=5011 token=000c
+2026-12-30T19:57:47.945+02:00 seq=12 value=30.5 rtt_ms=142.510 request_mid=5012 response_type=ACK response_mid=5012 token=000d
+2026-12-30T19:57:48.875+02:00 seq=13 value=31.375 rtt_ms=73.316 request_mid=5013 response_type=ACK response_mid=5013 token=000e
+2026-12-30T19:57:49.873+02:00 seq=14 value=32.25 rtt_ms=70.158 request_mid=5014 response_type=ACK response_mid=5014 token=000f
+2026-12-30T19:57:50.832+02:00 seq=15 value=33.125 rtt_ms=29.417 request_mid=5015 response_type=ACK response_mid=5015 token=0010
+2026-12-30T19:57:51.833+02:00 seq=16 value=34.0 rtt_ms=29.876 request_mid=5016 response_type=ACK response_mid=5016 token=0011
+2026-12-30T19:57:52.878+02:00 seq=17 value=33.125 rtt_ms=75.143 request_mid=5017 response_type=ACK response_mid=5017 token=0012
+2026-12-30T19:57:53.891+02:00 seq=18 value=32.25 rtt_ms=88.650 request_mid=5018 response_type=ACK response_mid=5018 token=0013
+2026-12-30T19:57:55.333+02:00 seq=19 value=31.375 rtt_ms=530.805 request_mid=5019 response_type=ACK response_mid=5019 token=0014
+2026-12-30T19:57:55.849+02:00 seq=20 value=30.5 rtt_ms=45.571 request_mid=5020 response_type=ACK response_mid=5020 token=0015
+2026-12-30T19:57:56.859+02:00 seq=21 value=29.625 rtt_ms=57.200 request_mid=5021 response_type=ACK response_mid=5021 token=0016
+2026-12-30T19:57:57.896+02:00 seq=22 value=28.75 rtt_ms=93.583 request_mid=5022 response_type=ACK response_mid=5022 token=0017
+2026-12-30T19:57:58.883+02:00 seq=23 value=27.875 rtt_ms=80.790 request_mid=5023 response_type=ACK response_mid=5023 token=0018
+SUMMARY received=24 sent=24 min_ms=29.417 mean_ms=105.921 max_ms=530.805

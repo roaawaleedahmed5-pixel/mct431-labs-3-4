@@ -1,0 +1,16 @@
+2026-12-30T19:54:30.016+02:00 SUBACK Granted QoS 1, Granted QoS 1
+2026-12-30T19:54:30.388+02:00 command=LED ON value=25.25
+2026-12-30T19:54:30.703+02:00 reply=led on rtt_ms=313.000
+2026-12-30T19:54:35.416+02:00 command=LED OFF value=23.5
+2026-12-30T19:54:35.634+02:00 reply=led off rtt_ms=219.000
+2026-12-30T19:54:38.208+02:00 command=LED ON value=25.25
+2026-12-30T19:54:38.511+02:00 reply=led on rtt_ms=312.000
+2026-12-30T19:54:44.724+02:00 command=LED OFF value=23.5
+2026-12-30T19:54:45.133+02:00 reply=led off rtt_ms=407.000
+2026-12-30T19:54:49.446+02:00 command=LED ON value=25.25
+2026-12-30T19:54:50.177+02:00 reply=led on rtt_ms=735.000
+2026-12-30T19:54:57.251+02:00 command=LED OFF value=23.5
+2026-12-30T19:54:57.565+02:00 reply=led off rtt_ms=312.000
+2026-12-30T19:54:59.713+02:00 command=LED ON value=25.25
+2026-12-30T19:55:00.018+02:00 reply=led on rtt_ms=312.000
+SUMMARY round_trips=7 on=4 off=3 mean_ms=372.857

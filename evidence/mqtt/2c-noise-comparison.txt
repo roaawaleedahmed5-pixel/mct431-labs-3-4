@@ -1,0 +1,9 @@
+2026-12-30T19:55:02.413+02:00 SUBACK Granted QoS 1
+crossing_seq=230 single=1 hysteresis=1
+crossing_seq=251 single=1 hysteresis=1
+crossing_seq=262 single=1 hysteresis=1
+crossing_seq=283 single=1 hysteresis=1
+crossing_seq=294 single=1 hysteresis=1
+crossing_seq=315 single=1 hysteresis=1
+crossing_seq=326 single=1 hysteresis=1
+SUMMARY crossings=7 seed=431 single_commands=7 single_per_crossing=1.000 hysteresis_commands=7 hysteresis_per_crossing=1.000
